@@ -1,0 +1,13 @@
+{
+  "name": "shift-schedule",
+  "owner": {
+    "name": "Jakob Müller-Ibold"
+  },
+  "plugins": [
+    {
+      "name": "shift-schedule",
+      "source": "./",
+      "description": "Staff shift schedules from a real solver, made in a chat with your assistant."
+    }
+  ]
+}

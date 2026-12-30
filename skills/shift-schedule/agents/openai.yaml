@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shift schedule"
+  short_description: "Staff schedules from a real solver, as Excel and PDF"
+  default_prompt: "Make a shift schedule for my team."

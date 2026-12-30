@@ -1,0 +1,114 @@
+[
+ {
+  "name": "relax_worker_constraints",
+  "config": {
+   "optimization_mode": "none",
+   "slack_mode": "cover_demand",
+   "solve_mode": "one_shift_per_day",
+   "enforce_rest_time": true,
+   "enforce_free_days": {},
+   "enforce_consecutive_free": {},
+   "enforce_supervision": false,
+   "unpopular_job": false,
+   "fairness_groups": {},
+   "fairness_active": false,
+   "enforce_max_weekend_days": {},
+   "enforce_max_special_fairness_days": {},
+   "enforce_max_consecutive_work": {},
+   "weekend_preferences": {},
+   "coworker_preferences": {},
+   "job_preferences": {},
+   "supervision_overlap_threshold": 1.0,
+   "time_limit_seconds": 600,
+   "optimality_gap": 0.05,
+   "feasibility_mode": false,
+   "objective": {
+    "penalty_weights": {
+     "rest_time_violation": 100000,
+     "free_days_violation": 1000,
+     "consecutive_days_violation": 100,
+     "max_consecutive_work_violation": 100,
+     "max_weekend_days_violation": 100,
+     "fairness_violation": 10,
+     "unpopular_job_violation": 10,
+     "target_hours_overtime": 10
+    }
+   },
+   "strategy": {
+    "id": "relax_worker_constraints",
+    "label": "Relax worker constraints",
+    "description": "Relax worker constraints",
+    "weights": {
+     "rest_time_violation": 100000,
+     "free_days_violation": 1000,
+     "consecutive_days_violation": 100,
+     "max_consecutive_work_violation": 100,
+     "max_weekend_days_violation": 100,
+     "fairness_violation": 10,
+     "unpopular_job_violation": 10,
+     "target_hours_overtime": 10
+    },
+    "supervision_overlap_threshold": 1.0
+   }
+  }
+ },
+ {
+  "name": "relax_balanced",
+  "config": {
+   "optimization_mode": "none",
+   "slack_mode": "balanced",
+   "solve_mode": "one_shift_per_day",
+   "enforce_rest_time": true,
+   "enforce_free_days": {},
+   "enforce_consecutive_free": {},
+   "enforce_supervision": false,
+   "unpopular_job": false,
+   "fairness_groups": {},
+   "fairness_active": false,
+   "enforce_max_weekend_days": {},
+   "enforce_max_special_fairness_days": {},
+   "enforce_max_consecutive_work": {},
+   "weekend_preferences": {},
+   "coworker_preferences": {},
+   "job_preferences": {},
+   "supervision_overlap_threshold": 1.0,
+   "time_limit_seconds": 600,
+   "optimality_gap": 0.05,
+   "feasibility_mode": false,
+   "objective": {
+    "penalty_weights": {
+     "demand_under_coverage": 1000000.0,
+     "staffing_relation_violation": 1000.0,
+     "rest_time_violation": 100000,
+     "free_days_violation": 1000,
+     "consecutive_days_violation": 100,
+     "max_consecutive_work_violation": 100,
+     "max_weekend_days_violation": 100,
+     "supervision_violation": 100.0,
+     "fairness_violation": 10,
+     "unpopular_job_violation": 10,
+     "target_hours_overtime": 10
+    }
+   },
+   "strategy": {
+    "id": "relax_balanced",
+    "label": "Relax demand and worker rules together",
+    "description": "Last resort when no single-sided relaxation has a schedule: unfilled demand is minimised first, then the worker-rule violations.",
+    "weights": {
+     "demand_under_coverage": 1000000.0,
+     "staffing_relation_violation": 1000.0,
+     "rest_time_violation": 100000,
+     "free_days_violation": 1000,
+     "consecutive_days_violation": 100,
+     "max_consecutive_work_violation": 100,
+     "max_weekend_days_violation": 100,
+     "supervision_violation": 100.0,
+     "fairness_violation": 10,
+     "unpopular_job_violation": 10,
+     "target_hours_overtime": 10
+    },
+    "supervision_overlap_threshold": 1.0
+   }
+  }
+ }
+]

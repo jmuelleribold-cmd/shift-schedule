@@ -1,0 +1,1962 @@
+{
+ "payload": {
+  "month": 3,
+  "year": 2026,
+  "startDate": "2026-03-05",
+  "numDays": 8,
+  "timeSlotMinutes": 30,
+  "persons": [
+   {
+    "name": "P0",
+    "minShiftLength": 4,
+    "maxShiftLength": 8,
+    "hours": "12,5",
+    "ruhzeit": 11,
+    "skillLevel": "Neutral",
+    "monthAvailability": {
+     "1": {
+      "status": "Arbeiten",
+      "from": "10:00",
+      "to": "24:00",
+      "vacationHours (day)": 0
+     },
+     "2": {
+      "status": "Arbeiten",
+      "from": "07:00",
+      "to": "17:00",
+      "vacationHours (day)": 0
+     },
+     "3": {
+      "status": "Arbeiten",
+      "from": "06:00",
+      "to": "14:00",
+      "vacationHours (day)": 0
+     },
+     "5": {
+      "status": "Arbeiten",
+      "from": "10:00",
+      "to": "24:00",
+      "vacationHours (day)": 0
+     },
+     "6": {
+      "status": "Arbeiten",
+      "from": "06:00",
+      "to": "14:00",
+      "vacationHours (day)": 4
+     },
+     "7": {
+      "status": "Arbeiten",
+      "from": "08:00",
+      "to": "18:00",
+      "vacationHours (day)": 0
+     },
+     "8": {
+      "status": "Arbeiten",
+      "from": "08:00",
+      "to": "14:00",
+      "vacationHours (day)": 0
+     }
+    },
+    "Aufeinanderfolgend": "Ja",
+    "Max. Wochenend-Arbeitstage": 0,
+    "Max. Sondertags-Arbeitstage": 0,
+    "Wochenend präferenz": "Frei",
+    "preferredJobs": [
+     "J0"
+    ]
+   },
+   {
+    "name": "P1",
+    "minShiftLength": 4,
+    "maxShiftLength": 6,
+    "hours": 16,
+    "ruhzeit": 13,
+    "skillLevel": "Neutral",
+    "monthAvailability": {
+     "1": {
+      "status": "Arbeiten",
+      "from": "10:00",
+      "to": "20:00",
+      "vacationHours (day)": 0
+     },
+     "2": {
+      "status": "Arbeiten",
+      "from": "10:00",
+      "to": "24:00",
+      "vacationHours (day)": 0
+     },
+     "3": {
+      "status": "Arbeiten",
+      "from": "10:00",
+      "to": "20:00",
+      "vacationHours (day)": 0
+     },
+     "4": {
+      "status": "Arbeiten",
+      "from": "07:00",
+      "to": "13:00",
+      "vacationHours (day)": 0
+     },
+     "5": {
+      "status": "Arbeiten",
+      "from": "08:00",
+      "to": "16:00",
+      "vacationHours (day)": 0
+     },
+     "6": {
+      "status": "Frei",
+      "from": "frei",
+      "to": "frei",
+      "vacationHours (day)": 8
+     },
+     "7": {
+      "status": "Arbeiten",
+      "from": "07:00",
+      "to": "13:00",
+      "vacationHours (day)": 0
+     },
+     "8": {
+      "status": "Arbeiten",
+      "from": "08:00",
+      "to": "14:00",
+      "vacationHours (day)": 0
+     }
+    },
+    "Freie Tage pro Woche": 5,
+    "Aufeinanderfolgend": "Ja",
+    "max arbeitstage in folge": 3,
+    "preferredCoworkers": [
+     "P1"
+    ],
+    "avoidedCoworkers": [
+     "P2"
+    ],
+    "preferredJobs": [
+     "J1"
+    ]
+   },
+   {
+    "name": "P2",
+    "minShiftLength": 6,
+    "maxShiftLength": 10,
+    "hours": 40,
+    "ruhzeit": 0,
+    "skillLevel": "Anfänger",
+    "monthAvailability": {
+     "1": {
+      "status": "Arbeiten",
+      "from": "08:00",
+      "to": "18:00",
+      "vacationHours (day)": 0
+     },
+     "3": {
+      "status": "Arbeiten",
+      "from": "07:00",
+      "to": "17:00",
+      "vacationHours (day)": 0
+     },
+     "4": {
+      "status": "Arbeiten",
+      "from": "08:00",
+      "to": "22:00",
+      "vacationHours (day)": 0
+     },
+     "5": {
+      "status": "Arbeiten",
+      "from": "08:00",
+      "to": "22:00",
+      "vacationHours (day)": 0
+     },
+     "6": {
+      "status": "Arbeiten",
+      "from": "07:00",
+      "to": "17:00",
+      "vacationHours (day)": 0
+     },
+     "7": {
+      "status": "Arbeiten",
+      "from": "07:00",
+      "to": "17:00",
+      "vacationHours (day)": 0
+     },
+     "8": {
+      "status": "Arbeiten",
+      "from": "10:00",
+      "to": "16:00",
+      "vacationHours (day)": 0
+     }
+    },
+    "Wochenend präferenz": "Frei",
+    "timePreferences": [
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      2,
+      0,
+      0,
+      0,
+      2,
+      2,
+      0,
+      3,
+      3,
+      3,
+      1,
+      0,
+      2,
+      2,
+      3,
+      0,
+      2,
+      0,
+      3,
+      3,
+      1,
+      1,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      3,
+      0,
+      2,
+      0,
+      1,
+      0,
+      1,
+      1,
+      3,
+      2,
+      3,
+      3,
+      0,
+      0,
+      3,
+      3,
+      2,
+      3,
+      0,
+      0,
+      2,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      3,
+      2,
+      2,
+      0,
+      0,
+      3,
+      1,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      3,
+      0,
+      3,
+      1,
+      0,
+      3,
+      2,
+      2,
+      3,
+      3,
+      0,
+      2,
+      2,
+      0
+     ],
+     [
+      0,
+      2,
+      3,
+      2,
+      3,
+      2,
+      0,
+      0,
+      3,
+      3,
+      1,
+      1,
+      0,
+      1,
+      2,
+      1,
+      1,
+      0,
+      0,
+      2,
+      0,
+      3,
+      0,
+      1,
+      2,
+      0,
+      2,
+      1,
+      1,
+      2,
+      3,
+      1,
+      2,
+      3,
+      1,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      3,
+      2,
+      2,
+      2,
+      3,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      3,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0,
+      0,
+      1,
+      3,
+      0,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      2,
+      0,
+      3,
+      0,
+      0,
+      2,
+      3,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      3,
+      0,
+      1,
+      0,
+      0,
+      2,
+      1,
+      0,
+      2,
+      3
+     ],
+     [
+      2,
+      3,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      3,
+      0,
+      3,
+      0,
+      3,
+      2,
+      0,
+      2,
+      1,
+      2,
+      3,
+      1,
+      0,
+      2,
+      0,
+      3,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      2,
+      3,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      2,
+      1,
+      2,
+      1,
+      1,
+      3,
+      2,
+      2,
+      1,
+      0,
+      3,
+      3,
+      3,
+      1,
+      0,
+      0,
+      1,
+      2,
+      1,
+      3,
+      3,
+      0,
+      3,
+      2
+     ]
+    ]
+   },
+   {
+    "name": "P3",
+    "minShiftLength": 2,
+    "maxShiftLength": 2,
+    "hours": 12,
+    "ruhzeit": 11,
+    "skillLevel": "Experte",
+    "monthAvailability": {
+     "1": {
+      "status": "Arbeiten",
+      "from": "10:00",
+      "to": "24:00",
+      "vacationHours (day)": 0
+     },
+     "2": {
+      "status": "Arbeiten",
+      "from": "07:00",
+      "to": "15:00",
+      "vacationHours (day)": 0
+     },
+     "3": {
+      "status": "Arbeiten",
+      "from": "10:00",
+      "to": "20:00",
+      "vacationHours (day)": 0
+     },
+     "4": {
+      "status": "Arbeiten",
+      "from": "06:00",
+      "to": "12:00",
+      "vacationHours (day)": 0
+     },
+     "5": {
+      "status": "Arbeiten",
+      "from": "10:00",
+      "to": "20:00",
+      "vacationHours (day)": 0
+     },
+     "6": {
+      "status": "Arbeiten",
+      "from": "10:00",
+      "to": "20:00",
+      "vacationHours (day)": 0
+     },
+     "7": {
+      "status": "Arbeiten",
+      "from": "06:00",
+      "to": "14:00",
+      "vacationHours (day)": 0
+     },
+     "8": {
+      "status": "Frei",
+      "from": "frei",
+      "to": "frei",
+      "vacationHours (day)": 0
+     }
+    },
+    "max arbeitstage in folge": 2,
+    "Max. Wochenend-Arbeitstage": 0,
+    "Wochenend präferenz": "Arbeiten",
+    "preferredCoworkers": [
+     "P1"
+    ]
+   }
+  ],
+  "positions": [
+   {
+    "name": "J0",
+    "allowedPersons": [
+     "P0",
+     "P1",
+     "P2",
+     "P3"
+    ],
+    "isUnpleasantJob": false,
+    "durationMatters": false,
+    "monthDays": {
+     "1": [
+      {
+       "from": "10:00",
+       "to": "20:00",
+       "minPersons": 1
+      }
+     ],
+     "2": [
+      {
+       "from": "08:00",
+       "to": "12:00",
+       "minPersons": 1
+      }
+     ],
+     "3": [
+      {
+       "from": "09:00",
+       "to": "12:00",
+       "minPersons": 1
+      }
+     ],
+     "4": [
+      {
+       "from": "08:00",
+       "to": "18:00",
+       "minPersons": 2,
+       "maxPersons": 2
+      },
+      {
+       "from": "06:00",
+       "to": "14:00",
+       "minPersons": 1
+      }
+     ],
+     "5": [
+      {
+       "from": "10:00",
+       "to": "20:00",
+       "minPersons": 1
+      }
+     ],
+     "6": [
+      {
+       "from": "10:00",
+       "to": "14:00",
+       "minPersons": 0,
+       "maxPersons": 1
+      }
+     ],
+     "7": [
+      {
+       "from": "09:00",
+       "to": "13:00",
+       "minPersons": 1
+      }
+     ],
+     "8": [
+      {
+       "from": "06:00",
+       "to": "09:00",
+       "minPersons": 1
+      },
+      {
+       "from": "09:00",
+       "to": "15:00",
+       "minPersons": 1,
+       "maxPersons": 1
+      }
+     ]
+    }
+   },
+   {
+    "name": "J1",
+    "allowedPersons": [
+     "P0",
+     "P1",
+     "P2",
+     "P3"
+    ],
+    "isUnpleasantJob": true,
+    "durationMatters": true,
+    "monthDays": {
+     "1": [
+      {
+       "from": "08:00",
+       "to": "18:00",
+       "minPersons": 1
+      }
+     ],
+     "2": [
+      {
+       "from": "06:00",
+       "to": "10:00",
+       "minPersons": 1
+      },
+      {
+       "from": "10:00",
+       "to": "16:00",
+       "minPersons": 1
+      }
+     ],
+     "3": [
+      {
+       "from": "10:00",
+       "to": "18:00",
+       "minPersons": 1,
+       "maxPersons": 1
+      }
+     ],
+     "5": [
+      {
+       "from": "06:00",
+       "to": "16:00",
+       "minPersons": 1
+      }
+     ],
+     "6": [
+      {
+       "from": "09:00",
+       "to": "19:00",
+       "minPersons": 1
+      }
+     ],
+     "7": [
+      {
+       "from": "09:00",
+       "to": "19:00",
+       "minPersons": 1,
+       "maxPersons": 1
+      }
+     ]
+    }
+   }
+  ],
+  "specialFairnessDates": [
+   "2026-03-10"
+  ],
+  "RulesOverview": {
+   "Freie Tage pro Woche": "Aktiv",
+   "Qualifikationslevel": "Aktiv",
+   "Wochenend-Strategie & Fairness": "Aktiv",
+   "Wochenendarbeit": "Nicht Aktiv",
+   "Maximale Arbeitstage in Folge": "Nicht Aktiv"
+  },
+  "demandGroups": [
+   {
+    "name": "G",
+    "positions": [
+     "J0",
+     "J1"
+    ],
+    "monthDays": {
+     "1": [
+      {
+       "from": "09:00",
+       "to": "17:00",
+       "minPersons": 1
+      }
+     ],
+     "2": [
+      {
+       "from": "06:00",
+       "to": "14:00",
+       "minPersons": 1
+      }
+     ],
+     "4": [
+      {
+       "from": "10:00",
+       "to": "20:00",
+       "minPersons": 1
+      }
+     ],
+     "7": [
+      {
+       "from": "08:00",
+       "to": "18:00",
+       "minPersons": 1
+      }
+     ]
+    }
+   }
+  ],
+  "staffingRelations": [
+   {
+    "name": "R",
+    "terms": [
+     {
+      "position": "J0",
+      "coef": 2
+     },
+     {
+      "position": "J1",
+      "coef": -1
+     }
+    ],
+    "op": ">=",
+    "rhs": 1,
+    "appliesWhen": "always",
+    "strength": "preferred",
+    "monthDays": {
+     "1": [
+      {
+       "from": "08:00",
+       "to": "30:00"
+      }
+     ],
+     "2": [
+      {
+       "from": "08:00",
+       "to": "30:00"
+      }
+     ],
+     "3": [
+      {
+       "from": "08:00",
+       "to": "12:00"
+      }
+     ],
+     "4": [
+      {
+       "from": "08:00",
+       "to": "30:00"
+      }
+     ],
+     "5": [
+      {
+       "from": "08:00",
+       "to": "30:00"
+      }
+     ],
+     "6": [
+      {
+       "from": "08:00",
+       "to": "12:00"
+      }
+     ],
+     "7": [
+      {
+       "from": "08:00",
+       "to": "12:00"
+      }
+     ],
+     "8": [
+      {
+       "from": "08:00",
+       "to": "12:00"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "name": "relax_demand_min_total_hours",
+   "config": {
+    "optimization_mode": "minimize_total_hours",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_min_total_hours",
+     "label": "Minimum assigned hours",
+     "description": "Prefers the shortest feasible coverage. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204001175.5
+   ]
+  },
+  {
+   "name": "relax_demand_min_undertime",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_min_undertime",
+     "label": "Target hours baseline",
+     "description": "Balances target-hour coverage with the standard soft preference weights. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204001195.0
+   ]
+  },
+  {
+   "name": "relax_demand_hours_fit",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 0.5,
+      "target_hours_undertime": 5.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 2.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_hours_fit",
+     "label": "Target hours priority",
+     "description": "Strongly prefers people reaching their desired monthly hours. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 0.5,
+      "target_hours_undertime": 5.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 2.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204000443.0
+   ]
+  },
+  {
+   "name": "relax_demand_hours_fair",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 2.0,
+      "target_hours_undertime_max": 200.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_hours_fair",
+     "label": "Fair hours shortfall",
+     "description": "Spreads any shortfall against target hours evenly: minimises the largest undertime share. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 2.0,
+      "target_hours_undertime_max": 200.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204000443.0
+   ]
+  },
+  {
+   "name": "relax_demand_preferred_timeslots",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 8.0,
+      "target_hours_undertime": 0.5,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_preferred_timeslots",
+     "label": "Preferred timeslots priority",
+     "description": "Strongly prioritizes assigning people to their preferred timeslots. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 8.0,
+      "target_hours_undertime": 0.5,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204001170.0
+   ]
+  },
+  {
+   "name": "relax_demand_weekend_fairness",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 75.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_weekend_fairness",
+     "label": "Weekend / special-day fairness priority",
+     "description": "Minimizes differences in weekend plus selected special-day work across the fairness group. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 75.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204001195.0
+   ]
+  },
+  {
+   "name": "relax_demand_balanced_weekend",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 50.0,
+      "time_preference_weight": 2.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_balanced_weekend",
+     "label": "Weekend preference priority",
+     "description": "Prioritizes explicit weekend work/free preferences. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 50.0,
+      "time_preference_weight": 2.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204001035.0
+   ]
+  },
+  {
+   "name": "relax_demand_unpleasant_fairness",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 75.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.5,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_unpleasant_fairness",
+     "label": "Unpleasant job fairness priority",
+     "description": "Spreads unpleasant work as evenly as possible. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 75.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.5,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204001294.0
+   ]
+  },
+  {
+   "name": "relax_demand_balanced_mixed",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 30.0,
+      "unpopular_job_violation": 30.0,
+      "weekend_preference_weight": 30.0,
+      "time_preference_weight": 3.0,
+      "target_hours_undertime": 2.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_balanced_mixed",
+     "label": "Balanced mixed priorities",
+     "description": "Uses a broad weighting mix across hours, preferences, fairness days, and unpleasant work. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 30.0,
+      "unpopular_job_violation": 30.0,
+      "weekend_preference_weight": 30.0,
+      "time_preference_weight": 3.0,
+      "target_hours_undertime": 2.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204001194.0
+   ]
+  },
+  {
+   "name": "relax_demand_supervision_overlap_75",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 0.75,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 2.0,
+      "target_hours_undertime": 2.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_supervision_overlap_75",
+     "label": "Supervision 75% overlap",
+     "description": "Allows a lower expert overlap threshold while keeping demand strict. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 2.0,
+      "target_hours_undertime": 2.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 0.75
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204001245.0
+   ]
+  },
+  {
+   "name": "relax_demand_supervision_overlap_50",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 0.5,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 2.0,
+      "target_hours_undertime": 2.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_supervision_overlap_50",
+     "label": "Supervision 50% overlap",
+     "description": "Allows a lower expert overlap threshold while keeping demand strict. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 2.0,
+      "target_hours_undertime": 2.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 0.5
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204001245.0
+   ]
+  },
+  {
+   "name": "relax_demand_raised_caps",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "one_shift_per_day",
+    "enforce_rest_time": true,
+    "enforce_free_days": {
+     "P1": 5
+    },
+    "enforce_consecutive_free": {
+     "P0": true,
+     "P1": true
+    },
+    "enforce_supervision": true,
+    "unpopular_job": true,
+    "fairness_groups": {},
+    "fairness_active": true,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {
+     "P0": "Frei",
+     "P2": "Frei",
+     "P3": "Arbeiten"
+    },
+    "coworker_preferences": {
+     "P1": {
+      "avoid": [
+       "P2"
+      ]
+     },
+     "P3": {
+      "prefer": [
+       "P1"
+      ]
+     }
+    },
+    "job_preferences": {
+     "P0": {
+      "prefer": [
+       "J0"
+      ]
+     },
+     "P1": {
+      "prefer": [
+       "J1"
+      ]
+     }
+    },
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 186,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 1.0,
+      "time_preference_weight": 0.5,
+      "target_hours_undertime": 12.0,
+      "coworker_preference_weight": 0.5,
+      "job_preference_weight": 0.5,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_over_cap": 4.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "raise_demand_caps": true,
+    "strategy": {
+     "id": "relax_demand_raised_caps",
+     "label": "More hours: maximum raised",
+     "description": "Goes over your maximum head count (by up to 25%, at least one person) where that gives people hours they want toward their target. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 1.0,
+      "time_preference_weight": 0.5,
+      "target_hours_undertime": 12.0,
+      "coworker_preference_weight": 0.5,
+      "job_preference_weight": 0.5,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_over_cap": 4.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "gaplimit",
+    204001774.0
+   ]
+  }
+ ]
+}

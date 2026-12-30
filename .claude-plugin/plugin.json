@@ -1,0 +1,9 @@
+{
+  "name": "shift-schedule",
+  "description": "Staff shift schedules from a real solver, made in a chat with your assistant.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jakob Müller-Ibold"
+  },
+  "license": "MIT"
+}

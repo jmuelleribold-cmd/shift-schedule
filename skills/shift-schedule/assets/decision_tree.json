@@ -1,0 +1,703 @@
+{
+ "version": 1,
+ "prefix": "SETUP",
+ "codeOrder": ["type", "size", "people", "entry", "rules", "language", "theme"],
+ "steps": [
+  {
+   "id": "look",
+   "title": {
+    "en": "How should it look?",
+    "de": "Wie soll es aussehen?",
+    "fr": "Quelle apparence ?",
+    "es": "¿Qué aspecto prefieres?"
+   },
+   "fields": [
+    "language",
+    "theme"
+   ]
+  },
+  {
+   "id": "business",
+   "title": {
+    "en": "What are you planning for?",
+    "de": "Wofür planst du?",
+    "fr": "Pour quel type d’activité ?",
+    "es": "¿Para qué negocio planificas?"
+   },
+   "fields": [
+    "type",
+    "size"
+   ]
+  },
+  {
+   "id": "people",
+   "title": {
+    "en": "Who says when people can work?",
+    "de": "Wer trägt ein, wann jemand kann?",
+    "fr": "Qui indique les disponibilités ?",
+    "es": "¿Quién indica cuándo puede trabajar cada uno?"
+   },
+   "fields": [
+    "people"
+   ]
+  },
+  {
+   "id": "entry",
+   "title": {
+    "en": "How do you want to enter things?",
+    "de": "Wie möchtest du alles eingeben?",
+    "fr": "Comment voulez-vous saisir les données ?",
+    "es": "¿Cómo quieres introducir los datos?"
+   },
+   "fields": [
+    "entry"
+   ]
+  },
+  {
+   "id": "rules",
+   "title": {
+    "en": "Shifts and rules",
+    "de": "Schichten und Regeln",
+    "fr": "Services et règles",
+    "es": "Turnos y reglas"
+   },
+   "fields": [
+    "rules"
+   ]
+  }
+ ],
+ "fields": {
+  "type": {
+   "default": "restaurant",
+   "options": [
+    {
+     "id": "restaurant",
+     "code": "R",
+     "title": {
+      "en": "Restaurant",
+      "de": "Restaurant",
+      "fr": "Restaurant",
+      "es": "Restaurante"
+     },
+     "jobs": [
+      {
+       "name": {
+        "en": "Kitchen",
+        "de": "Küche",
+        "fr": "Cuisine",
+        "es": "Cocina"
+       },
+       "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "from": "11:00",
+       "to": "22:00",
+       "people": 1
+      },
+      {
+       "name": {
+        "en": "Service",
+        "de": "Service",
+        "fr": "Salle",
+        "es": "Sala"
+       },
+       "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "from": "11:00",
+       "to": "22:00",
+       "people": 2
+      }
+     ]
+    },
+    {
+     "id": "cafe",
+     "code": "C",
+     "title": {
+      "en": "Café or bar",
+      "de": "Café oder Bar",
+      "fr": "Café ou bar",
+      "es": "Cafetería o bar"
+     },
+     "jobs": [
+      {
+       "name": {
+        "en": "Counter",
+        "de": "Theke",
+        "fr": "Comptoir",
+        "es": "Barra"
+       },
+       "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "from": "08:00",
+       "to": "20:00",
+       "people": 1
+      }
+     ]
+    },
+    {
+     "id": "shop",
+     "code": "S",
+     "title": {
+      "en": "Shop",
+      "de": "Laden",
+      "fr": "Magasin",
+      "es": "Tienda"
+     },
+     "jobs": [
+      {
+       "name": {
+        "en": "Sales",
+        "de": "Verkauf",
+        "fr": "Vente",
+        "es": "Ventas"
+       },
+       "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "from": "09:00",
+       "to": "19:00",
+       "people": 1
+      }
+     ]
+    },
+    {
+     "id": "care",
+     "code": "P",
+     "title": {
+      "en": "Care",
+      "de": "Pflege",
+      "fr": "Soins",
+      "es": "Cuidados"
+     },
+     "jobs": [
+      {
+       "name": {
+        "en": "Day care",
+        "de": "Pflege tagsüber",
+        "fr": "Soins de jour",
+        "es": "Cuidado de día"
+       },
+       "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "from": "06:00",
+       "to": "22:00",
+       "people": 2
+      },
+      {
+       "name": {
+        "en": "Night watch",
+        "de": "Nachtwache",
+        "fr": "Garde de nuit",
+        "es": "Guardia de noche"
+       },
+       "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+       ],
+       "from": "22:00",
+       "to": "30:00",
+       "people": 1
+      }
+     ]
+    },
+    {
+     "id": "desk",
+     "code": "D",
+     "title": {
+      "en": "Office or service desk",
+      "de": "Büro oder Servicestelle",
+      "fr": "Bureau ou accueil",
+      "es": "Oficina o atención"
+     },
+     "jobs": [
+      {
+       "name": {
+        "en": "Desk",
+        "de": "Schalter",
+        "fr": "Accueil",
+        "es": "Mostrador"
+       },
+       "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "from": "08:00",
+       "to": "18:00",
+       "people": 1
+      }
+     ]
+    },
+    {
+     "id": "other",
+     "code": "X",
+     "title": {
+      "en": "Something else",
+      "de": "Etwas anderes",
+      "fr": "Autre chose",
+      "es": "Otra cosa"
+     },
+     "jobs": []
+    }
+   ]
+  },
+  "size": {
+   "title": {
+    "en": "How many people?",
+    "de": "Wie viele Leute?",
+    "fr": "Combien de personnes ?",
+    "es": "¿Cuántas personas?"
+   },
+   "default": "small",
+   "options": [
+    {
+     "id": "small",
+     "code": "5",
+     "title": {
+      "en": "Up to 8",
+      "de": "Bis 8",
+      "fr": "Jusqu’à 8",
+      "es": "Hasta 8"
+     },
+     "factor": 1
+    },
+    {
+     "id": "medium",
+     "code": "1",
+     "title": {
+      "en": "9 to 20",
+      "de": "9 bis 20",
+      "fr": "9 à 20",
+      "es": "De 9 a 20"
+     },
+     "factor": 2
+    },
+    {
+     "id": "large",
+     "code": "3",
+     "title": {
+      "en": "More than 20",
+      "de": "Mehr als 20",
+      "fr": "Plus de 20",
+      "es": "Más de 20"
+     },
+     "factor": 3
+    }
+   ]
+  },
+  "people": {
+   "default": "links",
+   "options": [
+    {
+     "id": "links",
+     "code": "L",
+     "title": {
+      "en": "My team, with a link",
+      "de": "Mein Team, über einen Link",
+      "fr": "Mon équipe, avec un lien",
+      "es": "Mi equipo, con un enlace"
+     },
+     "text": {
+      "en": "Everyone gets a personal link. You can still enter things yourself.",
+      "de": "Alle bekommen einen eigenen Link. Du kannst trotzdem selbst eintragen.",
+      "fr": "Chacun reçoit un lien personnel. Vous pouvez aussi saisir vous-même.",
+      "es": "Cada persona recibe su enlace. También puedes introducir datos tú."
+     },
+     "off": []
+    },
+    {
+     "id": "owner",
+     "code": "O",
+     "title": {
+      "en": "Only me",
+      "de": "Nur ich",
+      "fr": "Moi seulement",
+      "es": "Solo yo"
+     },
+     "text": {
+      "en": "No links to hand out. The parts for employees are hidden.",
+      "de": "Keine Links zum Verteilen. Alles für Mitarbeitende ist ausgeblendet.",
+      "fr": "Aucun lien à distribuer. Les parties pour les employés sont masquées.",
+      "es": "Sin enlaces que repartir. Se oculta lo que es para empleados."
+     },
+     "off": [
+      "employee_links",
+      "shift_changes"
+     ]
+    }
+   ]
+  },
+  "entry": {
+   "default": "ai",
+   "options": [
+    {
+     "id": "ai",
+     "code": "A",
+     "title": {
+      "en": "With AI help",
+      "de": "Mit KI-Hilfe",
+      "fr": "Avec l’aide de l’IA",
+      "es": "Con ayuda de la IA"
+     },
+     "text": {
+      "en": "Write or upload what you have. The AI fills in the app.",
+      "de": "Schreib auf oder lade hoch, was du hast. Die KI trägt es ein.",
+      "fr": "Écrivez ou importez ce que vous avez. L’IA remplit l’application.",
+      "es": "Escribe o sube lo que tengas. La IA rellena la aplicación."
+     },
+     "off": []
+    },
+    {
+     "id": "hand",
+     "code": "H",
+     "title": {
+      "en": "By hand",
+      "de": "Von Hand",
+      "fr": "À la main",
+      "es": "A mano"
+     },
+     "text": {
+      "en": "Only forms and buttons. The AI chat is hidden.",
+      "de": "Nur Formulare und Knöpfe. Der KI-Chat ist ausgeblendet.",
+      "fr": "Seulement des formulaires et des boutons. Le chat IA est masqué.",
+      "es": "Solo formularios y botones. El chat de IA se oculta."
+     },
+     "off": [
+      "ai_chat"
+     ]
+    },
+    {
+     "id": "unsure",
+     "code": "U",
+     "title": {
+      "en": "Not sure yet",
+      "de": "Weiß noch nicht",
+      "fr": "Pas encore sûr",
+      "es": "Aún no lo sé"
+     },
+     "text": {
+      "en": "Start by hand. The AI stays one click away.",
+      "de": "Fang von Hand an. Die KI bleibt einen Klick entfernt.",
+      "fr": "Commencez à la main. L’IA reste à un clic.",
+      "es": "Empieza a mano. La IA queda a un clic."
+     },
+     "off": []
+    }
+   ]
+  },
+  "rules": {
+   "default": "suggested",
+   "options": [
+    {
+     "id": "suggested",
+     "code": "G",
+     "title": {
+      "en": "Start with a suggestion",
+      "de": "Mit einem Vorschlag beginnen",
+      "fr": "Commencer avec une proposition",
+      "es": "Empezar con una propuesta"
+     },
+     "text": {
+      "en": "Typical jobs and opening hours, two free days a week, at most five days in a row. Change anything later.",
+      "de": "Typische Jobs und Zeiten, zwei freie Tage pro Woche, höchstens fünf Tage am Stück. Alles lässt sich ändern.",
+      "fr": "Postes et horaires typiques, deux jours libres par semaine, cinq jours d’affilée au plus. Tout est modifiable.",
+      "es": "Puestos y horarios típicos, dos días libres por semana, cinco días seguidos como máximo. Todo se puede cambiar."
+     },
+     "rules": {
+      "freeDaysActive": true,
+      "freeDaysValue": 2,
+      "consecutiveActive": true,
+      "consecutiveValue": 5
+     }
+    },
+    {
+     "id": "own",
+     "code": "N",
+     "title": {
+      "en": "Use what I bring",
+      "de": "Meine eigenen Angaben",
+      "fr": "Utiliser mes données",
+      "es": "Usar mis propios datos"
+     },
+     "text": {
+      "en": "Start empty. Your jobs and rules come from your file or from you.",
+      "de": "Leer beginnen. Jobs und Regeln kommen aus deiner Datei oder von dir.",
+      "fr": "Commencer à vide. Vos postes et règles viennent de votre fichier ou de vous.",
+      "es": "Empezar vacío. Los puestos y reglas salen de tu archivo o de ti."
+     }
+    }
+   ]
+  },
+  "language": {
+   "title": {
+    "en": "Language",
+    "de": "Sprache",
+    "fr": "Langue",
+    "es": "Idioma"
+   },
+   "default": "en",
+   "options": [
+    {
+     "id": "en",
+     "code": "E",
+     "title": {
+      "en": "English",
+      "de": "English",
+      "fr": "English",
+      "es": "English"
+     }
+    },
+    {
+     "id": "de",
+     "code": "D",
+     "title": {
+      "en": "Deutsch",
+      "de": "Deutsch",
+      "fr": "Deutsch",
+      "es": "Deutsch"
+     }
+    },
+    {
+     "id": "fr",
+     "code": "F",
+     "title": {
+      "en": "Français",
+      "de": "Français",
+      "fr": "Français",
+      "es": "Français"
+     }
+    },
+    {
+     "id": "es",
+     "code": "S",
+     "title": {
+      "en": "Español",
+      "de": "Español",
+      "fr": "Español",
+      "es": "Español"
+     }
+    }
+   ]
+  },
+  "theme": {
+   "title": {
+    "en": "Colours",
+    "de": "Farben",
+    "fr": "Couleurs",
+    "es": "Colores"
+   },
+   "default": "light",
+   "options": [
+    {
+     "id": "light",
+     "code": "L",
+     "title": {
+      "en": "Light",
+      "de": "Hell",
+      "fr": "Clair",
+      "es": "Claro"
+     }
+    },
+    {
+     "id": "dark",
+     "code": "D",
+     "title": {
+      "en": "Dark",
+      "de": "Dunkel",
+      "fr": "Sombre",
+      "es": "Oscuro"
+     }
+    }
+   ]
+  }
+ },
+ "words": {
+  "kicker": {
+   "en": "Setup",
+   "de": "Einrichtung",
+   "fr": "Configuration",
+   "es": "Configuración"
+  },
+  "skip": {
+   "en": "Skip setup",
+   "de": "Überspringen",
+   "fr": "Passer",
+   "es": "Omitir"
+  },
+  "next": {
+   "en": "Next",
+   "de": "Weiter",
+   "fr": "Suivant",
+   "es": "Siguiente"
+  },
+  "back": {
+   "en": "Back",
+   "de": "Zurück",
+   "fr": "Retour",
+   "es": "Atrás"
+  },
+  "defaults": {
+   "en": "Use defaults for the rest",
+   "de": "Rest mit Standardwerten",
+   "fr": "Valeurs par défaut pour le reste",
+   "es": "Valores predeterminados para el resto"
+  },
+  "finish": {
+   "en": "Finish",
+   "de": "Fertig",
+   "fr": "Terminer",
+   "es": "Terminar"
+  },
+  "more": {
+   "en": "More options",
+   "de": "Weitere Möglichkeiten",
+   "fr": "Plus d’options",
+   "es": "Más opciones"
+  },
+  "moreText": {
+   "en": "Single parts can be switched off later in the settings menu. Nothing is deleted.",
+   "de": "Einzelne Teile kannst du später im Einstellungsmenü ausschalten. Gelöscht wird nichts.",
+   "fr": "Vous pourrez désactiver certaines parties dans les réglages. Rien n’est supprimé.",
+   "es": "Puedes desactivar partes más tarde en los ajustes. No se borra nada."
+  },
+  "haveCode": {
+   "en": "I have a setup code",
+   "de": "Ich habe einen Einrichtungscode",
+   "fr": "J’ai un code de configuration",
+   "es": "Tengo un código de configuración"
+  },
+  "useCode": {
+   "en": "Use code",
+   "de": "Code verwenden",
+   "fr": "Utiliser le code",
+   "es": "Usar código"
+  },
+  "badCode": {
+   "en": "This code holds no answers. Just answer the questions.",
+   "de": "In diesem Code stehen keine Antworten. Beantworte einfach die Fragen.",
+   "fr": "Ce code ne contient aucune réponse. Répondez simplement aux questions.",
+   "es": "Este código no contiene respuestas. Contesta las preguntas."
+  },
+  "known": {
+   "en": "We already have these answers",
+   "de": "Diese Antworten haben wir schon",
+   "fr": "Nous avons déjà ces réponses",
+   "es": "Ya tenemos estas respuestas"
+  },
+  "looksGood": {
+   "en": "Looks good",
+   "de": "Passt so",
+   "fr": "C’est bon",
+   "es": "Está bien"
+  },
+  "change": {
+   "en": "Change something",
+   "de": "Etwas ändern",
+   "fr": "Modifier",
+   "es": "Cambiar algo"
+  },
+  "existingTitle": {
+   "en": "Change your settings?",
+   "de": "Einstellungen ändern?",
+   "fr": "Modifier vos réglages ?",
+   "es": "¿Cambiar tus ajustes?"
+  },
+  "existingText": {
+   "en": "The link would change this in your workspace. People, jobs, rules and schedules stay as they are.",
+   "de": "Der Link würde das hier ändern. Personen, Jobs, Regeln und Pläne bleiben, wie sie sind.",
+   "fr": "Le lien modifierait ceci. Personnes, postes, règles et plannings restent inchangés.",
+   "es": "El enlace cambiaría esto. Personas, puestos, reglas y horarios se quedan igual."
+  },
+  "apply": {
+   "en": "Change",
+   "de": "Ändern",
+   "fr": "Modifier",
+   "es": "Cambiar"
+  },
+  "keep": {
+   "en": "Keep everything",
+   "de": "Alles so lassen",
+   "fr": "Ne rien changer",
+   "es": "Dejar todo igual"
+  },
+  "on": {
+   "en": "on",
+   "de": "an",
+   "fr": "activé",
+   "es": "activado"
+  },
+  "off": {
+   "en": "off",
+   "de": "aus",
+   "fr": "désactivé",
+   "es": "desactivado"
+  },
+  "doneTitle": {
+   "en": "You're set",
+   "de": "Alles bereit",
+   "fr": "C’est prêt",
+   "es": "Todo listo"
+  },
+  "doneText": {
+   "en": "You can change all of this later.",
+   "de": "Du kannst alles später ändern.",
+   "fr": "Tout peut être modifié plus tard.",
+   "es": "Puedes cambiarlo todo más adelante."
+  },
+  "start": {
+   "en": "Start",
+   "de": "Loslegen",
+   "fr": "Commencer",
+   "es": "Empezar"
+  },
+  "tour": {
+   "en": "Show me around",
+   "de": "Zeig mir alles",
+   "fr": "Faire la visite",
+   "es": "Enséñame la aplicación"
+  },
+  "failed": {
+   "en": "That could not be saved. Try again.",
+   "de": "Das ließ sich nicht speichern. Versuch es noch einmal.",
+   "fr": "Impossible d’enregistrer. Réessayez.",
+   "es": "No se ha podido guardar. Inténtalo de nuevo."
+  }
+ }
+}

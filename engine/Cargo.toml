@@ -1,0 +1,27 @@
+[package]
+name = "rapid"
+version = "0.1.0"
+edition = "2021"
+description = "Workforce scheduling engine: the rules of flexible_pattern_formulation_solver.py, solved by search with proofs where they are cheap"
+publish = false
+
+[[bin]]
+name = "rapid"
+path = "src/main.rs"
+
+[lib]
+name = "rapid"
+path = "src/lib.rs"
+
+[dependencies]
+libm = "0.2"
+# preserve_order: maps are walked in the order Python wrote them, like the SCIP
+# model does (sums of floats then add up in the same order).
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "unwind"
+debug = 1

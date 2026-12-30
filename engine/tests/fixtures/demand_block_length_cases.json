@@ -1,0 +1,19 @@
+[
+  {"name": "one person around the clock is no shift", "longestShift": 8,
+   "today": [["00:00", "24:00", 1]], "tomorrow": [["00:00", "24:00", 1]], "blocks": []},
+  {"name": "a 24-hour duty the owner allows", "longestShift": 24,
+   "today": [["00:00", "24:00", 1]], "tomorrow": [["00:00", "24:00", 1]], "blocks": [["00:00", "24:00"]]},
+  {"name": "a second person by day: 20 and 24 hours go, 12 and 16 stay", "longestShift": 8,
+   "today": [["00:00", "08:00", 1], ["08:00", "20:00", 2], ["20:00", "24:00", 1]], "tomorrow": [["00:00", "24:00", 1]],
+   "blocks": [["08:00", "20:00"], ["08:00", "24:00"]]},
+  {"name": "a long opening day stays one shift", "longestShift": 8,
+   "today": [["06:00", "22:00", 1]], "tomorrow": [], "blocks": [["06:00", "22:00"]]},
+  {"name": "an hour more is too long", "longestShift": 8,
+   "today": [["05:00", "22:00", 1]], "tomorrow": [], "blocks": []},
+  {"name": "unless the owner allows it", "longestShift": 17,
+   "today": [["05:00", "22:00", 1]], "tomorrow": [], "blocks": [["05:00", "22:00"]]},
+  {"name": "over midnight as well", "longestShift": 8,
+   "today": [["08:00", "24:00", 1]], "tomorrow": [["00:00", "06:00", 1]], "blocks": [["08:00", "24:00"]]},
+  {"name": "over midnight, allowed", "longestShift": 22,
+   "today": [["08:00", "24:00", 1]], "tomorrow": [["00:00", "06:00", 1]], "blocks": [["08:00", "24:00"], ["08:00", "30:00"]]}
+]

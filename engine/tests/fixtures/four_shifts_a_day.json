@@ -1,0 +1,212 @@
+{
+ "payload": {
+  "month": 3,
+  "year": 2026,
+  "startDate": "2026-03-02",
+  "numDays": 1,
+  "timeSlotMinutes": 60,
+  "solveMode": "rest_time_only",
+  "specialFairnessDates": [],
+  "RulesOverview": {},
+  "persons": [
+   {
+    "name": "P0",
+    "minShiftLength": 2,
+    "maxShiftLength": 3,
+    "hours": 100,
+    "ruhzeit": 0,
+    "skillLevel": "Neutral",
+    "monthAvailability": {
+     "1": {
+      "status": "Arbeiten",
+      "from": "07:00",
+      "to": "21:00",
+      "vacationHours (day)": 0
+     }
+    }
+   }
+  ],
+  "positions": [
+   {
+    "name": "J",
+    "allowedPersons": [
+     "P0"
+    ],
+    "isUnpleasantJob": false,
+    "durationMatters": true,
+    "monthDays": {
+     "1": [
+      {
+       "from": "09:00",
+       "to": "19:00",
+       "minPersons": 1
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "name": "check_strict",
+   "config": {
+    "optimization_mode": "none",
+    "slack_mode": "none",
+    "solve_mode": "rest_time_only",
+    "enforce_rest_time": false,
+    "enforce_free_days": {},
+    "enforce_consecutive_free": {},
+    "enforce_supervision": false,
+    "unpopular_job": false,
+    "fairness_groups": {},
+    "fairness_active": false,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {},
+    "coworker_preferences": {},
+    "job_preferences": {},
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 60,
+    "optimality_gap": 0.05,
+    "feasibility_mode": true,
+    "objective": {
+     "penalty_weights": {}
+    },
+    "strategy": {
+     "id": "check_strict",
+     "label": "Strict feasibility",
+     "description": "Strict feasibility",
+     "weights": {},
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "optimal",
+    0.0
+   ]
+  },
+  {
+   "name": "opt_min_undertime",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "none",
+    "solve_mode": "rest_time_only",
+    "enforce_rest_time": false,
+    "enforce_free_days": {},
+    "enforce_consecutive_free": {},
+    "enforce_supervision": false,
+    "unpopular_job": false,
+    "fairness_groups": {},
+    "fairness_active": false,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {},
+    "coworker_preferences": {},
+    "job_preferences": {},
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 1200,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0
+     }
+    },
+    "strategy": {
+     "id": "opt_min_undertime",
+     "label": "Target hours baseline",
+     "description": "Balances target-hour coverage with the standard soft preference weights.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "optimal",
+    90.0
+   ]
+  },
+  {
+   "name": "relax_demand_min_undertime",
+   "config": {
+    "optimization_mode": "minimize_undertime",
+    "slack_mode": "protect_workers",
+    "solve_mode": "rest_time_only",
+    "enforce_rest_time": false,
+    "enforce_free_days": {},
+    "enforce_consecutive_free": {},
+    "enforce_supervision": false,
+    "unpopular_job": false,
+    "fairness_groups": {},
+    "fairness_active": false,
+    "enforce_max_weekend_days": {},
+    "enforce_max_special_fairness_days": {},
+    "enforce_max_consecutive_work": {},
+    "weekend_preferences": {},
+    "coworker_preferences": {},
+    "job_preferences": {},
+    "supervision_overlap_threshold": 1.0,
+    "time_limit_seconds": 180,
+    "optimality_gap": 0.05,
+    "feasibility_mode": false,
+    "objective": {
+     "penalty_weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     }
+    },
+    "strategy": {
+     "id": "relax_demand_min_undertime",
+     "label": "Target hours baseline",
+     "description": "Balances target-hour coverage with the standard soft preference weights. Demand may be left under-covered (minimised first) to keep worker rules intact.",
+     "weights": {
+      "fairness_violation": 1.0,
+      "unpopular_job_violation": 1.0,
+      "weekend_preference_weight": 10.0,
+      "time_preference_weight": 1.0,
+      "target_hours_undertime": 1.0,
+      "coworker_preference_weight": 1.0,
+      "job_preference_weight": 1.0,
+      "max_special_fairness_days_violation": 1000.0,
+      "staffing_relation_preferred": 10.0,
+      "demand_under_coverage": 1000000.0,
+      "staffing_relation_violation": 1000.0
+     },
+     "supervision_overlap_threshold": 1.0
+    }
+   },
+   "scip": [
+    "optimal",
+    90.0
+   ]
+  }
+ ]
+}
